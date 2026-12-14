@@ -1,0 +1,13 @@
+# Use this workspace to collaborate
+workspace:
+  id: 8de0f74f-f4af-4e92-878d-1c9754d501e0
+
+localResources:
+  collections:
+    - ../docs/EV-Finder.postman_collection.json
+
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
+cloudResources:
+  collections:
+    ../postman/collections/EV Finder — CSE 2118 Project Tests: f404d851-de38-4d08-b00c-f1be36240710
