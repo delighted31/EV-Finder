@@ -1,4 +1,4 @@
-# ⚡ EV Finder — EV Charging & Battery-Swap Finder and Booking System
+# ⚡ EV Finder - EV Charging & Battery-Swap Finder and Booking System
 
 A full-stack mobile platform for **finding, reserving and paying for EV charging and battery-swap
 slots**, with a parallel **fuel / LPG station module** and a built-in **energy news feed**.
