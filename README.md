@@ -30,7 +30,7 @@ slots**, with a parallel **fuel / LPG station module** and a built-in **energy n
 
 ## 🎯 What it does
 
-EV adoption is held back by *range anxiety* — drivers don't know whether a charger is free, and
+EV adoption is held back by *range anxiety* - drivers don't know whether a charger is free, and
 battery-swap points, petrol pumps and LPG stations have no live status anywhere. EV Finder solves
 this for three kinds of people:
 
@@ -65,20 +65,20 @@ news feed of the latest fuel, LPG, EV and energy-policy headlines.
 ## ✨ Feature highlights
 
 ### For drivers
-- **Dashboard home** — search, sort (Top rated / Most reviewed / Price / A–Z / Available now),
+- **Dashboard home** - search, sort (Top rated / Most reviewed / Price / A–Z / Available now),
   featured station card, upcoming-booking banner, fuel section and news carousel.
-- **Live availability bars** — a colour-coded percentage (green > 50 %, amber > 15 %, red below)
+- **Live availability bars** - a colour-coded percentage (green > 50 %, amber > 15 %, red below)
   computed from real bookings, updating live over WebSocket.
-- **Free map** — osmdroid + OpenStreetMap with green EV, amber fuel and blue LPG markers,
+- **Free map** - osmdroid + OpenStreetMap with green EV, amber fuel and blue LPG markers,
   POI info cards and one-tap hand-off to turn-by-turn navigation. No API key, no billing.
-- **Booking → Payment → Receipt** — pick vehicle, date and time; conflicts are rejected
+- **Booking → Payment → Receipt** - pick vehicle, date and time; conflicts are rejected
   server-side; simulated payment with a real cost breakdown and a demo-failure switch;
   a receipt with a booking reference.
-- **Ratings that matter** — one review per completed session; the station's average rating
+- **Ratings that matter** - one review per completed session; the station's average rating
   decides its position in every list, so the best stations surface first.
-- **Notifications** — an animated bell badge (swings + pops on a new arrival) and a full inbox.
-- **Fuel & LPG** — browse pumps filtered by fuel type and stock, with queue/stock/price detail.
-- **Issue reporting** — report a bug or station problem straight to the admins and follow
+- **Notifications** - an animated bell badge (swings + pops on a new arrival) and a full inbox.
+- **Fuel & LPG** - browse pumps filtered by fuel type and stock, with queue/stock/price detail.
+- **Issue reporting** - report a bug or station problem straight to the admins and follow
   the reply.
 
 ### For operators
@@ -97,14 +97,14 @@ news feed of the latest fuel, LPG, EV and energy-policy headlines.
 - Manual refresh of the news cache.
 
 ### Engineering highlights
-- **Double-booking prevention** — capacity-based overlap counting inside the booking transaction.
-- **Live availability** — one grouped query returns current occupancy for every service (no N+1).
-- **Rating-ranked search** — average rating → review count → name, deterministic ordering.
-- **Resilient notifications** — created in their own transaction and never able to roll back the
+- **Double-booking prevention** - capacity-based overlap counting inside the booking transaction.
+- **Live availability** - one grouped query returns current occupancy for every service (no N+1).
+- **Rating-ranked search** - average rating → review count → name, deterministic ordering.
+- **Resilient notifications** - created in their own transaction and never able to roll back the
   business action that triggered them.
-- **Graceful external dependencies** — Overpass POI fetch falls back to a curated seed; news is
+- **Graceful external dependencies** - Overpass POI fetch falls back to a curated seed; news is
   cached so the section survives an unreachable feed.
-- **Consistent design system** — ~30 named colour tokens and 20+ shared Compose components, so
+- **Consistent design system** - ~30 named colour tokens and 20+ shared Compose components, so
   all three role shells look and behave the same.
 
 ---
@@ -352,7 +352,7 @@ main                         ← integrated, always-runnable state
 ```
 
 Contributions arrived via branches/PRs and were **selectively integrated** into `main` rather
-than merged blindly — each incoming screen was checked for regressions before adoption, and
+than merged blindly - each incoming screen was checked for regressions before adoption, and
 duplicate or conflicting implementations (for example a second, parallel review system) were
 deliberately left out to keep a single source of truth.
 
