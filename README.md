@@ -151,7 +151,7 @@ news feed of the latest fuel, LPG, EV and energy-policy headlines.
 ┌──────────────────────────────────────────────────────────────────────┐
 │                  Android client (Kotlin + Compose)                   │
 │    Role shells:  EVFinderApp (USER) │ OperatorApp │ AdminApp         │
-│    UI (Compose) → ViewModel → Repository → Retrofit / WebSocket       │
+│    UI (Compose) → ViewModel → Repository → Retrofit / WebSocket      │
 │    Local: TokenStore (JWT + role) · osmdroid MapView                 │
 └───────────────┬──────────────────────────────────┬───────────────────┘
                 │ REST + JWT bearer                │ WebSocket ws://…/ws
@@ -160,7 +160,7 @@ news feed of the latest fuel, LPG, EV and energy-policy headlines.
 │                 Spring Boot API — modular monolith                   │
 │   Controllers → Services → impl → Repositories (JPA) → Entities      │
 │   Security (JWT filter · @PreAuthorize) · GlobalExceptionHandler     │
-│   NotificationService · AvailabilityWebSocketHandler · DemoDataSeeder │
+│   NotificationService · AvailabilityWebSocketHandler · DemoDataSeeder│
 └───────────────┬──────────────────────────────────┬───────────────────┘
                 │ Hibernate / JDBC                 │ server-side HTTP
                 ▼                                  ▼
