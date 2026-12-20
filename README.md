@@ -421,8 +421,7 @@ deliberately left out to keep a single source of truth.
 
 ## 🙏 Credits
 
-Built as an **AOOP course project** by the EV Finder team (`akif908` and collaborators) using
-only free and open tooling: Spring Boot, MySQL, Kotlin/Jetpack Compose, OpenStreetMap/osmdroid,
+Built as an AOOP course project using only free and open tooling: Spring Boot, MySQL, Kotlin/Jetpack Compose, OpenStreetMap/osmdroid,
 Overpass API and Google News RSS.
 
 No AI/ML, no paid maps, no paid APIs, no real payment gateway — every external dependency is
