@@ -1,4 +1,4 @@
-# ⚡ EV Finder - EV Charging & Battery-Swap Finder and Booking System
+# EV Finder - EV Charging & Battery-Swap Finder and Booking System
 
 A full-stack mobile platform for **finding, reserving and paying for EV charging and battery-swap
 slots**, with a parallel **fuel / LPG station module** and a built-in **energy news feed**.
@@ -8,7 +8,7 @@ slots**, with a parallel **fuel / LPG station module** and a built-in **energy n
 
 ---
 
-## 📖 Table of Contents
+## Table of Contents
 
 - [What it does](#-what-it-does)
 - [Roles at a glance](#-roles-at-a-glance)
@@ -28,7 +28,7 @@ slots**, with a parallel **fuel / LPG station module** and a built-in **energy n
 
 ---
 
-## 🎯 What it does
+## What it does
 
 EV adoption is held back by *range anxiety* - drivers don't know whether a charger is free, and
 battery-swap points, petrol pumps and LPG stations have no live status anywhere. EV Finder solves
@@ -46,7 +46,7 @@ news feed of the latest fuel, LPG, EV and energy-policy headlines.
 
 ---
 
-## 👥 Roles at a glance
+## Roles at a glance
 
 | Capability | USER | OPERATOR | ADMIN |
 |---|:--:|:--:|:--:|
@@ -62,7 +62,7 @@ news feed of the latest fuel, LPG, EV and energy-policy headlines.
 
 ---
 
-## ✨ Feature highlights
+##  Feature highlights
 
 ### For drivers
 - **Dashboard home** - search, sort (Top rated / Most reviewed / Price / A–Z / Available now),
@@ -145,7 +145,7 @@ news feed of the latest fuel, LPG, EV and energy-policy headlines.
 
 ---
 
-## 🏗 Architecture
+## Architecture
 
 ```
 ┌──────────────────────────────────────────────────────────────────────┐
@@ -177,7 +177,7 @@ BookingServiceImpl` (capacity check + overlap count + save + WebSocket broadcast
 
 ---
 
-## 🚀 Quick start
+##  Quick start
 
 ### 1. Prerequisites
 - **JDK 17**
@@ -216,7 +216,7 @@ Full DDL for reference: [`schema.sql`](schema.sql).
 
 ---
 
-## 🔑 Demo accounts
+## Demo accounts
 
 | Role | Email | Password | Lands on |
 |---|---|---|---|
@@ -228,7 +228,7 @@ The role stored in the JWT decides which app shell is mounted — there is no ro
 
 ---
 
-## 📁 Project structure
+## Project structure
 
 ```
 EV finder/
@@ -272,7 +272,7 @@ EV finder/
 
 ---
 
-## 🔌 API overview
+##  API overview
 
 All endpoints return JSON; every endpoint outside `/api/auth/**` requires
 `Authorization: Bearer <jwt>`.
@@ -323,7 +323,7 @@ Notable design choices: `password_hash` (BCrypt, never plain text) · composite 
 
 ---
 
-## 🛠 Development process
+## Development process
 
 The project was built in **vertical slices** — each phase delivered a working end-to-end
 feature rather than a layer in isolation:
@@ -358,7 +358,7 @@ deliberately left out to keep a single source of truth.
 
 ---
 
-## ✅ Verification status
+## Verification status
 
 | Area | Result |
 |---|---|
@@ -379,7 +379,7 @@ deliberately left out to keep a single source of truth.
 
 ---
 
-## 📚 Documentation index
+## Documentation index
 
 | Document | What's inside |
 |---|---|
@@ -397,7 +397,7 @@ deliberately left out to keep a single source of truth.
 
 ---
 
-## ⚠️ Known limitations & roadmap
+## Known limitations & roadmap
 
 **Current limitations**
 1. No scheduler flips a booking to `COMPLETED`, so a confirmed booking whose slot has elapsed
@@ -419,7 +419,7 @@ deliberately left out to keep a single source of truth.
 
 ---
 
-## 🙏 Credits
+## Credits
 
 Built as an AOOP course project using only free and open tooling: Spring Boot, MySQL, Kotlin/Jetpack Compose, OpenStreetMap/osmdroid,
 Overpass API and Google News RSS.
