@@ -122,7 +122,7 @@ class AdminBookingsViewModel : ViewModel() {
     }
 }
 
-// ─── Issue reports inbox ─────────────────────────────────────────────────────
+//  Issue reports inbox 
 data class AdminIssuesUiState(
     val loading: Boolean = true,
     val issues: List<com.example.evfinder.core.model.IssueDto> = emptyList(),
