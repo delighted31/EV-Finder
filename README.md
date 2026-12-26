@@ -109,7 +109,7 @@ news feed of the latest fuel, LPG, EV and energy-policy headlines.
 
 ---
 
-## 🧰 Tech stack
+##  Tech stack
 
 ### Backend
 | Concern | Technology |
